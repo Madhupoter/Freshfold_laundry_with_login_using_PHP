@@ -1,0 +1,554 @@
+[2025-08-19 04:40:44] Exception: Unknown column 'created_at' in 'field list'
+[2025-08-19 04:44:55] Received data: {"name":"xxxxx","email":"madhu@enternine.com","phone":"9177099054","address":"An unexpected error occurred. Please try again later.","pickupDate":"2025-08-21","pickupTime":"15:00-16:00","orderDetails":{"Dry Cleaning":{"Shirt":0,"Mundu":0,"Saree":0,"Setsaree":0,"Pattusaree":0,"Pant":0,"Top":0,"Bottom":0,"Shawl":0,"Sheet":0,"Blanket":1,"Pillow":0,"Baniyan":0,"Skirt":0,"Pattupavada and Blouse":0,"Blouse":0,"Jacket":0,"Coat,Pant":0,"Towel":0,"T-Shirt":0,"Neriyath":0},"Ironing":{"Shirt":0,"T-Shirt":0,"Pant":0,"Jeans":0,"Dress":0,"Skirt":0,"Kurta":0,"Salwar Suit":0,"Saree Plain":0,"Doti":0,"Lehenga":0,"Shawl":0,"Blouse":0,"Regular Clothes <br>  (per piece)":0,"Delicate Clothes <br>  (per piece)":0,"Heavy Items <br>  (per piece)":0,"Curtain":0,"School Uniform":0,"Thobe":0,"Saree Silk":0},"Wash + Fold":{"Shirt":0,"T-Shirt":0,"Pant":0,"Jeans":0,"Dress":0,"Skirt":0,"Kurta":0,"Salwar Suit":0,"Saree":0,"Regular Clothes <br> (per kg)":0,"Delicate Clothes <br>  (per kg)":0,"Heavy Items <br>  (per kg)":0,"Specialty Items <br>  (per piece)":0,"Lungi":0,"Blanket - Single":0,"Blanket - Double":0,"Prayer Mat":0,"Bed Sheet - Single":0,"Bath Towel":0,"Socks - 1 Pair":0,"Boxer - Men":0,"Panty - Lady":0,"Petti coat":0,"Vest - Men":0,"Apron":0,"Hand Towel":0,"Pillow Cover":0,"Bed Sheet Double":0,"Night Gown":0,"Jacket - Outdoor":0},"Drying + Fold":{"Shirt per piece":0,"T-Shirt per piece":0,"Kurta per piece":0,"Pant":0,"Jeans":0,"Dress":0,"Skirt":0,"Salwar Suit":0,"Saree":0,"Machine Drying <br> (per load)":0,"Hang Drying <br> (per load)":0,"Specialty Drying <br> (per item)":0},"Wash + Dry + Iron":{"Shirt":0,"Dhoti":0,"Saree":0,"Pant":0,"Curtain - Single Pane":0,"T-Shirt":0,"Single Dhoti":0,"Shorts":0,"Kurta - Standard Pack":0,"Salwar Bottom":0,"Vest - Men":0,"Petticoat":0,"Salwar Top":0,"Thobe":0,"Pillow Cover":0,"Bed Sheet - Single":0,"Bed Sheet Double":0,"Saree Silk":0,"Night Gown":0}},"totalPrice":250}
+[2025-08-19 04:44:55] Parsed data: Array
+(
+    [name] => xxxxx
+    [email] => madhu@enternine.com
+    [phone] => 9177099054
+    [address] => An unexpected error occurred. Please try again later.
+    [pickupDate] => 2025-08-21
+    [pickupTime] => 15:00-16:00
+    [orderDetails] => Array
+        (
+            [Dry Cleaning] => Array
+                (
+                    [Shirt] => 0
+                    [Mundu] => 0
+                    [Saree] => 0
+                    [Setsaree] => 0
+                    [Pattusaree] => 0
+                    [Pant] => 0
+                    [Top] => 0
+                    [Bottom] => 0
+                    [Shawl] => 0
+                    [Sheet] => 0
+                    [Blanket] => 1
+                    [Pillow] => 0
+                    [Baniyan] => 0
+                    [Skirt] => 0
+                    [Pattupavada and Blouse] => 0
+                    [Blouse] => 0
+                    [Jacket] => 0
+                    [Coat,Pant] => 0
+                    [Towel] => 0
+                    [T-Shirt] => 0
+                    [Neriyath] => 0
+                )
+
+            [Ironing] => Array
+                (
+                    [Shirt] => 0
+                    [T-Shirt] => 0
+                    [Pant] => 0
+                    [Jeans] => 0
+                    [Dress] => 0
+                    [Skirt] => 0
+                    [Kurta] => 0
+                    [Salwar Suit] => 0
+                    [Saree Plain] => 0
+                    [Doti] => 0
+                    [Lehenga] => 0
+                    [Shawl] => 0
+                    [Blouse] => 0
+                    [Regular Clothes <br>  (per piece)] => 0
+                    [Delicate Clothes <br>  (per piece)] => 0
+                    [Heavy Items <br>  (per piece)] => 0
+                    [Curtain] => 0
+                    [School Uniform] => 0
+                    [Thobe] => 0
+                    [Saree Silk] => 0
+                )
+
+            [Wash + Fold] => Array
+                (
+                    [Shirt] => 0
+                    [T-Shirt] => 0
+                    [Pant] => 0
+                    [Jeans] => 0
+                    [Dress] => 0
+                    [Skirt] => 0
+                    [Kurta] => 0
+                    [Salwar Suit] => 0
+                    [Saree] => 0
+                    [Regular Clothes <br> (per kg)] => 0
+                    [Delicate Clothes <br>  (per kg)] => 0
+                    [Heavy Items <br>  (per kg)] => 0
+                    [Specialty Items <br>  (per piece)] => 0
+                    [Lungi] => 0
+                    [Blanket - Single] => 0
+                    [Blanket - Double] => 0
+                    [Prayer Mat] => 0
+                    [Bed Sheet - Single] => 0
+                    [Bath Towel] => 0
+                    [Socks - 1 Pair] => 0
+                    [Boxer - Men] => 0
+                    [Panty - Lady] => 0
+                    [Petti coat] => 0
+                    [Vest - Men] => 0
+                    [Apron] => 0
+                    [Hand Towel] => 0
+                    [Pillow Cover] => 0
+                    [Bed Sheet Double] => 0
+                    [Night Gown] => 0
+                    [Jacket - Outdoor] => 0
+                )
+
+            [Drying + Fold] => Array
+                (
+                    [Shirt per piece] => 0
+                    [T-Shirt per piece] => 0
+                    [Kurta per piece] => 0
+                    [Pant] => 0
+                    [Jeans] => 0
+                    [Dress] => 0
+                    [Skirt] => 0
+                    [Salwar Suit] => 0
+                    [Saree] => 0
+                    [Machine Drying <br> (per load)] => 0
+                    [Hang Drying <br> (per load)] => 0
+                    [Specialty Drying <br> (per item)] => 0
+                )
+
+            [Wash + Dry + Iron] => Array
+                (
+                    [Shirt] => 0
+                    [Dhoti] => 0
+                    [Saree] => 0
+                    [Pant] => 0
+                    [Curtain - Single Pane] => 0
+                    [T-Shirt] => 0
+                    [Single Dhoti] => 0
+                    [Shorts] => 0
+                    [Kurta - Standard Pack] => 0
+                    [Salwar Bottom] => 0
+                    [Vest - Men] => 0
+                    [Petticoat] => 0
+                    [Salwar Top] => 0
+                    [Thobe] => 0
+                    [Pillow Cover] => 0
+                    [Bed Sheet - Single] => 0
+                    [Bed Sheet Double] => 0
+                    [Saree Silk] => 0
+                    [Night Gown] => 0
+                )
+
+        )
+
+    [totalPrice] => 250
+)
+
+[2025-08-19 04:44:55] Exception: Unknown column 'created_at' in 'field list' | File: /home3/enterni1/public_html/freshfold.co.in/process_booking.php | Line: 295
+[2025-08-19 05:03:52] Received data: {"name":"aaaaaaaa","email":"madhu@enternine.com","phone":"9177099054","address":"An unexpected error occurred: Unknown column 'created_at' in 'field list'","pickupDate":"2025-08-20","pickupTime":"10:00-11:00","orderDetails":{"Dry Cleaning":{"Shirt":2,"Mundu":0,"Saree":0,"Setsaree":0,"Pattusaree":0,"Pant":0,"Top":0,"Bottom":0,"Shawl":0,"Sheet":0,"Blanket":0,"Pillow":0,"Baniyan":0,"Skirt":0,"Pattupavada and Blouse":0,"Blouse":0,"Jacket":0,"Coat,Pant":0,"Towel":0,"T-Shirt":0,"Neriyath":0},"Ironing":{"Shirt":0,"T-Shirt":0,"Pant":0,"Jeans":0,"Dress":0,"Skirt":0,"Kurta":0,"Salwar Suit":0,"Saree Plain":0,"Doti":0,"Lehenga":0,"Shawl":0,"Blouse":0,"Regular Clothes <br>  (per piece)":0,"Delicate Clothes <br>  (per piece)":0,"Heavy Items <br>  (per piece)":0,"Curtain":0,"School Uniform":0,"Thobe":0,"Saree Silk":0},"Wash + Fold":{"Shirt":0,"T-Shirt":0,"Pant":0,"Jeans":0,"Dress":0,"Skirt":0,"Kurta":0,"Salwar Suit":0,"Saree":0,"Regular Clothes <br> (per kg)":0,"Delicate Clothes <br>  (per kg)":0,"Heavy Items <br>  (per kg)":0,"Specialty Items <br>  (per piece)":0,"Lungi":0,"Blanket - Single":0,"Blanket - Double":0,"Prayer Mat":0,"Bed Sheet - Single":0,"Bath Towel":0,"Socks - 1 Pair":0,"Boxer - Men":0,"Panty - Lady":0,"Petti coat":0,"Vest - Men":0,"Apron":0,"Hand Towel":0,"Pillow Cover":0,"Bed Sheet Double":0,"Night Gown":0,"Jacket - Outdoor":0},"Drying + Fold":{"Shirt per piece":0,"T-Shirt per piece":0,"Kurta per piece":0,"Pant":0,"Jeans":0,"Dress":0,"Skirt":0,"Salwar Suit":0,"Saree":0,"Machine Drying <br> (per load)":0,"Hang Drying <br> (per load)":0,"Specialty Drying <br> (per item)":0},"Wash + Dry + Iron":{"Shirt":0,"Dhoti":2,"Saree":0,"Pant":0,"Curtain - Single Pane":0,"T-Shirt":0,"Single Dhoti":0,"Shorts":0,"Kurta - Standard Pack":0,"Salwar Bottom":0,"Vest - Men":0,"Petticoat":0,"Salwar Top":0,"Thobe":0,"Pillow Cover":0,"Bed Sheet - Single":0,"Bed Sheet Double":0,"Saree Silk":0,"Night Gown":0}},"totalPrice":270}
+[2025-08-19 05:03:52] Parsed data: Array
+(
+    [name] => aaaaaaaa
+    [email] => madhu@enternine.com
+    [phone] => 9177099054
+    [address] => An unexpected error occurred: Unknown column 'created_at' in 'field list'
+    [pickupDate] => 2025-08-20
+    [pickupTime] => 10:00-11:00
+    [orderDetails] => Array
+        (
+            [Dry Cleaning] => Array
+                (
+                    [Shirt] => 2
+                    [Mundu] => 0
+                    [Saree] => 0
+                    [Setsaree] => 0
+                    [Pattusaree] => 0
+                    [Pant] => 0
+                    [Top] => 0
+                    [Bottom] => 0
+                    [Shawl] => 0
+                    [Sheet] => 0
+                    [Blanket] => 0
+                    [Pillow] => 0
+                    [Baniyan] => 0
+                    [Skirt] => 0
+                    [Pattupavada and Blouse] => 0
+                    [Blouse] => 0
+                    [Jacket] => 0
+                    [Coat,Pant] => 0
+                    [Towel] => 0
+                    [T-Shirt] => 0
+                    [Neriyath] => 0
+                )
+
+            [Ironing] => Array
+                (
+                    [Shirt] => 0
+                    [T-Shirt] => 0
+                    [Pant] => 0
+                    [Jeans] => 0
+                    [Dress] => 0
+                    [Skirt] => 0
+                    [Kurta] => 0
+                    [Salwar Suit] => 0
+                    [Saree Plain] => 0
+                    [Doti] => 0
+                    [Lehenga] => 0
+                    [Shawl] => 0
+                    [Blouse] => 0
+                    [Regular Clothes <br>  (per piece)] => 0
+                    [Delicate Clothes <br>  (per piece)] => 0
+                    [Heavy Items <br>  (per piece)] => 0
+                    [Curtain] => 0
+                    [School Uniform] => 0
+                    [Thobe] => 0
+                    [Saree Silk] => 0
+                )
+
+            [Wash + Fold] => Array
+                (
+                    [Shirt] => 0
+                    [T-Shirt] => 0
+                    [Pant] => 0
+                    [Jeans] => 0
+                    [Dress] => 0
+                    [Skirt] => 0
+                    [Kurta] => 0
+                    [Salwar Suit] => 0
+                    [Saree] => 0
+                    [Regular Clothes <br> (per kg)] => 0
+                    [Delicate Clothes <br>  (per kg)] => 0
+                    [Heavy Items <br>  (per kg)] => 0
+                    [Specialty Items <br>  (per piece)] => 0
+                    [Lungi] => 0
+                    [Blanket - Single] => 0
+                    [Blanket - Double] => 0
+                    [Prayer Mat] => 0
+                    [Bed Sheet - Single] => 0
+                    [Bath Towel] => 0
+                    [Socks - 1 Pair] => 0
+                    [Boxer - Men] => 0
+                    [Panty - Lady] => 0
+                    [Petti coat] => 0
+                    [Vest - Men] => 0
+                    [Apron] => 0
+                    [Hand Towel] => 0
+                    [Pillow Cover] => 0
+                    [Bed Sheet Double] => 0
+                    [Night Gown] => 0
+                    [Jacket - Outdoor] => 0
+                )
+
+            [Drying + Fold] => Array
+                (
+                    [Shirt per piece] => 0
+                    [T-Shirt per piece] => 0
+                    [Kurta per piece] => 0
+                    [Pant] => 0
+                    [Jeans] => 0
+                    [Dress] => 0
+                    [Skirt] => 0
+                    [Salwar Suit] => 0
+                    [Saree] => 0
+                    [Machine Drying <br> (per load)] => 0
+                    [Hang Drying <br> (per load)] => 0
+                    [Specialty Drying <br> (per item)] => 0
+                )
+
+            [Wash + Dry + Iron] => Array
+                (
+                    [Shirt] => 0
+                    [Dhoti] => 2
+                    [Saree] => 0
+                    [Pant] => 0
+                    [Curtain - Single Pane] => 0
+                    [T-Shirt] => 0
+                    [Single Dhoti] => 0
+                    [Shorts] => 0
+                    [Kurta - Standard Pack] => 0
+                    [Salwar Bottom] => 0
+                    [Vest - Men] => 0
+                    [Petticoat] => 0
+                    [Salwar Top] => 0
+                    [Thobe] => 0
+                    [Pillow Cover] => 0
+                    [Bed Sheet - Single] => 0
+                    [Bed Sheet Double] => 0
+                    [Saree Silk] => 0
+                    [Night Gown] => 0
+                )
+
+        )
+
+    [totalPrice] => 270
+)
+
+[2025-08-19 05:05:12] Received data: {"name":"sai charan","email":"charanpaluri55@gmail.com","phone":"93819343768","address":"76/111-46-2-D-2,geetha nagar Roadno:2","pickupDate":"2025-08-21","pickupTime":"08:00-09:00","orderDetails":{"Dry Cleaning":{"Shirt":1,"Mundu":1,"Saree":1,"Setsaree":0,"Pattusaree":0,"Pant":0,"Top":0,"Bottom":0,"Shawl":0,"Sheet":0,"Blanket":0,"Pillow":0,"Baniyan":0,"Skirt":0,"Pattupavada and Blouse":0,"Blouse":0,"Jacket":0,"Coat,Pant":0,"Towel":0,"T-Shirt":0,"Neriyath":0},"Ironing":{"Shirt":1,"T-Shirt":1,"Pant":0,"Jeans":0,"Dress":0,"Skirt":0,"Kurta":0,"Salwar Suit":0,"Saree Plain":0,"Doti":0,"Lehenga":0,"Shawl":0,"Blouse":0,"Regular Clothes <br>  (per piece)":0,"Delicate Clothes <br>  (per piece)":0,"Heavy Items <br>  (per piece)":0,"Curtain":0,"School Uniform":0,"Thobe":0,"Saree Silk":0},"Wash + Fold":{"Shirt":0,"T-Shirt":0,"Pant":0,"Jeans":0,"Dress":0,"Skirt":0,"Kurta":0,"Salwar Suit":0,"Saree":0,"Regular Clothes <br> (per kg)":0,"Delicate Clothes <br>  (per kg)":0,"Heavy Items <br>  (per kg)":0,"Specialty Items <br>  (per piece)":0,"Lungi":0,"Blanket - Single":0,"Blanket - Double":0,"Prayer Mat":0,"Bed Sheet - Single":0,"Bath Towel":0,"Socks - 1 Pair":0,"Boxer - Men":0,"Panty - Lady":0,"Petti coat":0,"Vest - Men":0,"Apron":0,"Hand Towel":0,"Pillow Cover":0,"Bed Sheet Double":0,"Night Gown":0,"Jacket - Outdoor":0},"Drying + Fold":{"Shirt per piece":0,"T-Shirt per piece":0,"Kurta per piece":0,"Pant":0,"Jeans":0,"Dress":0,"Skirt":0,"Salwar Suit":0,"Saree":0,"Machine Drying <br> (per load)":0,"Hang Drying <br> (per load)":0,"Specialty Drying <br> (per item)":0},"Wash + Dry + Iron":{"Shirt":0,"Dhoti":0,"Saree":0,"Pant":0,"Curtain - Single Pane":0,"T-Shirt":0,"Single Dhoti":0,"Shorts":0,"Kurta - Standard Pack":0,"Salwar Bottom":0,"Vest - Men":0,"Petticoat":0,"Salwar Top":0,"Thobe":0,"Pillow Cover":0,"Bed Sheet - Single":0,"Bed Sheet Double":0,"Saree Silk":0,"Night Gown":0}},"totalPrice":330}
+[2025-08-19 05:05:12] Parsed data: Array
+(
+    [name] => sai charan
+    [email] => charanpaluri55@gmail.com
+    [phone] => 93819343768
+    [address] => 76/111-46-2-D-2,geetha nagar Roadno:2
+    [pickupDate] => 2025-08-21
+    [pickupTime] => 08:00-09:00
+    [orderDetails] => Array
+        (
+            [Dry Cleaning] => Array
+                (
+                    [Shirt] => 1
+                    [Mundu] => 1
+                    [Saree] => 1
+                    [Setsaree] => 0
+                    [Pattusaree] => 0
+                    [Pant] => 0
+                    [Top] => 0
+                    [Bottom] => 0
+                    [Shawl] => 0
+                    [Sheet] => 0
+                    [Blanket] => 0
+                    [Pillow] => 0
+                    [Baniyan] => 0
+                    [Skirt] => 0
+                    [Pattupavada and Blouse] => 0
+                    [Blouse] => 0
+                    [Jacket] => 0
+                    [Coat,Pant] => 0
+                    [Towel] => 0
+                    [T-Shirt] => 0
+                    [Neriyath] => 0
+                )
+
+            [Ironing] => Array
+                (
+                    [Shirt] => 1
+                    [T-Shirt] => 1
+                    [Pant] => 0
+                    [Jeans] => 0
+                    [Dress] => 0
+                    [Skirt] => 0
+                    [Kurta] => 0
+                    [Salwar Suit] => 0
+                    [Saree Plain] => 0
+                    [Doti] => 0
+                    [Lehenga] => 0
+                    [Shawl] => 0
+                    [Blouse] => 0
+                    [Regular Clothes <br>  (per piece)] => 0
+                    [Delicate Clothes <br>  (per piece)] => 0
+                    [Heavy Items <br>  (per piece)] => 0
+                    [Curtain] => 0
+                    [School Uniform] => 0
+                    [Thobe] => 0
+                    [Saree Silk] => 0
+                )
+
+            [Wash + Fold] => Array
+                (
+                    [Shirt] => 0
+                    [T-Shirt] => 0
+                    [Pant] => 0
+                    [Jeans] => 0
+                    [Dress] => 0
+                    [Skirt] => 0
+                    [Kurta] => 0
+                    [Salwar Suit] => 0
+                    [Saree] => 0
+                    [Regular Clothes <br> (per kg)] => 0
+                    [Delicate Clothes <br>  (per kg)] => 0
+                    [Heavy Items <br>  (per kg)] => 0
+                    [Specialty Items <br>  (per piece)] => 0
+                    [Lungi] => 0
+                    [Blanket - Single] => 0
+                    [Blanket - Double] => 0
+                    [Prayer Mat] => 0
+                    [Bed Sheet - Single] => 0
+                    [Bath Towel] => 0
+                    [Socks - 1 Pair] => 0
+                    [Boxer - Men] => 0
+                    [Panty - Lady] => 0
+                    [Petti coat] => 0
+                    [Vest - Men] => 0
+                    [Apron] => 0
+                    [Hand Towel] => 0
+                    [Pillow Cover] => 0
+                    [Bed Sheet Double] => 0
+                    [Night Gown] => 0
+                    [Jacket - Outdoor] => 0
+                )
+
+            [Drying + Fold] => Array
+                (
+                    [Shirt per piece] => 0
+                    [T-Shirt per piece] => 0
+                    [Kurta per piece] => 0
+                    [Pant] => 0
+                    [Jeans] => 0
+                    [Dress] => 0
+                    [Skirt] => 0
+                    [Salwar Suit] => 0
+                    [Saree] => 0
+                    [Machine Drying <br> (per load)] => 0
+                    [Hang Drying <br> (per load)] => 0
+                    [Specialty Drying <br> (per item)] => 0
+                )
+
+            [Wash + Dry + Iron] => Array
+                (
+                    [Shirt] => 0
+                    [Dhoti] => 0
+                    [Saree] => 0
+                    [Pant] => 0
+                    [Curtain - Single Pane] => 0
+                    [T-Shirt] => 0
+                    [Single Dhoti] => 0
+                    [Shorts] => 0
+                    [Kurta - Standard Pack] => 0
+                    [Salwar Bottom] => 0
+                    [Vest - Men] => 0
+                    [Petticoat] => 0
+                    [Salwar Top] => 0
+                    [Thobe] => 0
+                    [Pillow Cover] => 0
+                    [Bed Sheet - Single] => 0
+                    [Bed Sheet Double] => 0
+                    [Saree Silk] => 0
+                    [Night Gown] => 0
+                )
+
+        )
+
+    [totalPrice] => 330
+)
+
+[2025-08-19 05:05:47] Received data: {"name":"sai charan","email":"charanpaluri55@gmail.com","phone":"7416494303","address":"76/111-46-2-D-2,geetha nagar Roadno:2","pickupDate":"2025-08-21","pickupTime":"08:00-09:00","orderDetails":{"Dry Cleaning":{"Shirt":1,"Mundu":1,"Saree":1,"Setsaree":0,"Pattusaree":0,"Pant":0,"Top":0,"Bottom":0,"Shawl":0,"Sheet":0,"Blanket":0,"Pillow":0,"Baniyan":0,"Skirt":0,"Pattupavada and Blouse":0,"Blouse":0,"Jacket":0,"Coat,Pant":0,"Towel":0,"T-Shirt":0,"Neriyath":0},"Ironing":{"Shirt":1,"T-Shirt":1,"Pant":0,"Jeans":0,"Dress":0,"Skirt":0,"Kurta":0,"Salwar Suit":0,"Saree Plain":0,"Doti":0,"Lehenga":0,"Shawl":0,"Blouse":0,"Regular Clothes <br>  (per piece)":0,"Delicate Clothes <br>  (per piece)":0,"Heavy Items <br>  (per piece)":0,"Curtain":0,"School Uniform":0,"Thobe":0,"Saree Silk":0},"Wash + Fold":{"Shirt":0,"T-Shirt":0,"Pant":0,"Jeans":0,"Dress":0,"Skirt":0,"Kurta":0,"Salwar Suit":0,"Saree":0,"Regular Clothes <br> (per kg)":0,"Delicate Clothes <br>  (per kg)":0,"Heavy Items <br>  (per kg)":0,"Specialty Items <br>  (per piece)":0,"Lungi":0,"Blanket - Single":0,"Blanket - Double":0,"Prayer Mat":0,"Bed Sheet - Single":0,"Bath Towel":0,"Socks - 1 Pair":0,"Boxer - Men":0,"Panty - Lady":0,"Petti coat":0,"Vest - Men":0,"Apron":0,"Hand Towel":0,"Pillow Cover":0,"Bed Sheet Double":0,"Night Gown":0,"Jacket - Outdoor":0},"Drying + Fold":{"Shirt per piece":0,"T-Shirt per piece":0,"Kurta per piece":0,"Pant":0,"Jeans":0,"Dress":0,"Skirt":0,"Salwar Suit":0,"Saree":0,"Machine Drying <br> (per load)":0,"Hang Drying <br> (per load)":0,"Specialty Drying <br> (per item)":0},"Wash + Dry + Iron":{"Shirt":0,"Dhoti":0,"Saree":0,"Pant":0,"Curtain - Single Pane":0,"T-Shirt":0,"Single Dhoti":0,"Shorts":0,"Kurta - Standard Pack":0,"Salwar Bottom":0,"Vest - Men":0,"Petticoat":0,"Salwar Top":0,"Thobe":0,"Pillow Cover":0,"Bed Sheet - Single":0,"Bed Sheet Double":0,"Saree Silk":0,"Night Gown":0}},"totalPrice":330}
+[2025-08-19 05:05:47] Parsed data: Array
+(
+    [name] => sai charan
+    [email] => charanpaluri55@gmail.com
+    [phone] => 7416494303
+    [address] => 76/111-46-2-D-2,geetha nagar Roadno:2
+    [pickupDate] => 2025-08-21
+    [pickupTime] => 08:00-09:00
+    [orderDetails] => Array
+        (
+            [Dry Cleaning] => Array
+                (
+                    [Shirt] => 1
+                    [Mundu] => 1
+                    [Saree] => 1
+                    [Setsaree] => 0
+                    [Pattusaree] => 0
+                    [Pant] => 0
+                    [Top] => 0
+                    [Bottom] => 0
+                    [Shawl] => 0
+                    [Sheet] => 0
+                    [Blanket] => 0
+                    [Pillow] => 0
+                    [Baniyan] => 0
+                    [Skirt] => 0
+                    [Pattupavada and Blouse] => 0
+                    [Blouse] => 0
+                    [Jacket] => 0
+                    [Coat,Pant] => 0
+                    [Towel] => 0
+                    [T-Shirt] => 0
+                    [Neriyath] => 0
+                )
+
+            [Ironing] => Array
+                (
+                    [Shirt] => 1
+                    [T-Shirt] => 1
+                    [Pant] => 0
+                    [Jeans] => 0
+                    [Dress] => 0
+                    [Skirt] => 0
+                    [Kurta] => 0
+                    [Salwar Suit] => 0
+                    [Saree Plain] => 0
+                    [Doti] => 0
+                    [Lehenga] => 0
+                    [Shawl] => 0
+                    [Blouse] => 0
+                    [Regular Clothes <br>  (per piece)] => 0
+                    [Delicate Clothes <br>  (per piece)] => 0
+                    [Heavy Items <br>  (per piece)] => 0
+                    [Curtain] => 0
+                    [School Uniform] => 0
+                    [Thobe] => 0
+                    [Saree Silk] => 0
+                )
+
+            [Wash + Fold] => Array
+                (
+                    [Shirt] => 0
+                    [T-Shirt] => 0
+                    [Pant] => 0
+                    [Jeans] => 0
+                    [Dress] => 0
+                    [Skirt] => 0
+                    [Kurta] => 0
+                    [Salwar Suit] => 0
+                    [Saree] => 0
+                    [Regular Clothes <br> (per kg)] => 0
+                    [Delicate Clothes <br>  (per kg)] => 0
+                    [Heavy Items <br>  (per kg)] => 0
+                    [Specialty Items <br>  (per piece)] => 0
+                    [Lungi] => 0
+                    [Blanket - Single] => 0
+                    [Blanket - Double] => 0
+                    [Prayer Mat] => 0
+                    [Bed Sheet - Single] => 0
+                    [Bath Towel] => 0
+                    [Socks - 1 Pair] => 0
+                    [Boxer - Men] => 0
+                    [Panty - Lady] => 0
+                    [Petti coat] => 0
+                    [Vest - Men] => 0
+                    [Apron] => 0
+                    [Hand Towel] => 0
+                    [Pillow Cover] => 0
+                    [Bed Sheet Double] => 0
+                    [Night Gown] => 0
+                    [Jacket - Outdoor] => 0
+                )
+
+            [Drying + Fold] => Array
+                (
+                    [Shirt per piece] => 0
+                    [T-Shirt per piece] => 0
+                    [Kurta per piece] => 0
+                    [Pant] => 0
+                    [Jeans] => 0
+                    [Dress] => 0
+                    [Skirt] => 0
+                    [Salwar Suit] => 0
+                    [Saree] => 0
+                    [Machine Drying <br> (per load)] => 0
+                    [Hang Drying <br> (per load)] => 0
+                    [Specialty Drying <br> (per item)] => 0
+                )
+
+            [Wash + Dry + Iron] => Array
+                (
+                    [Shirt] => 0
+                    [Dhoti] => 0
+                    [Saree] => 0
+                    [Pant] => 0
+                    [Curtain - Single Pane] => 0
+                    [T-Shirt] => 0
+                    [Single Dhoti] => 0
+                    [Shorts] => 0
+                    [Kurta - Standard Pack] => 0
+                    [Salwar Bottom] => 0
+                    [Vest - Men] => 0
+                    [Petticoat] => 0
+                    [Salwar Top] => 0
+                    [Thobe] => 0
+                    [Pillow Cover] => 0
+                    [Bed Sheet - Single] => 0
+                    [Bed Sheet Double] => 0
+                    [Saree Silk] => 0
+                    [Night Gown] => 0
+                )
+
+        )
+
+    [totalPrice] => 330
+)
+

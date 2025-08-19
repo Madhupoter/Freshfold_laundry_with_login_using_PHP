@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fresh Fold Laundry Service</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+
+    <link rel="stylesheet" href="Assets/CSS/modal.css">
+
+
+    <style>
+        body { background-color: #f8f9fa; }
+        .modal-content { border-radius: 0.5rem; border: none; box-shadow: 0 0.5rem 1rem rgba(0,0,0,0.15); }
+        .modal-header { background-color: #0d6efd; color: white; border-bottom: none; border-radius: 0.5rem 0.5rem 0 0; }
+        .modal-header .btn-close { filter: invert(1) grayscale(100%) brightness(200%); }
+        .modal-body { padding: 2rem; }
+        .modal-footer { border-top: none; padding: 1rem 2rem; background-color: #f8f9fa; border-radius: 0 0 0.5rem 0.5rem;}
+        .step-content { display: none; }
+        .step-content.active { display: block; animation: fadeIn 0.5s; }
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+        .progress { height: 0.5rem; margin-bottom: 2rem; }
+        .form-group { position: relative; margin-bottom: 1.5rem; }
+        .form-group .form-control, .form-group .form-select { padding: 0.75rem 1rem; border-radius: 0.25rem; border: 1px solid #ced4da; transition: border-color .15s ease-in-out,box-shadow .15s ease-in-out; }
+        .form-group .form-control:focus, .form-group .form-select:focus { border-color: #86b7fe; outline: 0; box-shadow: 0 0 0 0.25rem rgba(13,110,253,.25); }
+        .input-group-wrapper { position: relative; cursor: pointer; }
+        .input-group-wrapper label { position: absolute; top: -0.75rem; left: 0.75rem; font-size: 0.8rem; background: #fff; padding: 0 0.25rem; color: #6c757d; }
+        .service-tabs .nav-link { color: #495057; font-weight: 500; }
+        .service-tabs .nav-link.active { color: #0d6efd; border-color: #dee2e6 #dee2e6 #fff; border-bottom: 2px solid #0d6efd; }
+        .item-row { display: flex; justify-content: space-between; align-items: center; padding: 0.75rem 0; border-bottom: 1px solid #e9ecef; }
+        .item-row:last-child { border-bottom: none; }
+        .item-quantity .form-control { border-radius: 0; }
+        .summary-card { background-color: #f8f9fa; border: 1px solid #e9ecef; border-radius: 0.25rem; padding: 1.5rem; }
+        .btn { border-radius: 0.25rem; font-weight: 500; padding: 0.6rem 1.2rem; transition: all 0.2s ease; }
+        .btn-primary { 
+            background: linear-gradient(45deg, #e66465, #9198e5);
+    color: white;
+    border: none;
+    border-radius: 50px;
+    padding: 0.5rem 1.5rem;
+    box-shadow: 0 4px 6px rgba(13, 110, 253, 0.11); 
+        }
+        .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 7px 14px rgba(13, 110, 253, 0.1), 0 3px 6px rgba(0, 0, 0, 0.08); }
+        .btn-success { box-shadow: 0 4px 6px rgba(25, 135, 84, 0.11); }
+        .btn-success:hover { transform: translateY(-2px); box-shadow: 0 7px 14px rgba(25, 135, 84, 0.1), 0 3px 6px rgba(0, 0, 0, 0.08); }
+    </style>
+
+    
+</head>
+<body>
+
+    <button type="button" class="btn btn-primary btn-lg" data-bs-toggle="modal" data-bs-target="#laundryModal">
+      <i class="bi bi-box-seam"></i> Schedule a Pickup
+    </button>
+
+    <div class="modal fade" id="laundryModal" tabindex="-1" aria-labelledby="laundryModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="laundryModalLabel"><i class="bi bi-box-seam"></i> Fresh Fold - Schedule a Pickup</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="progress">
+                        <div class="progress-bar" id="progressBar" role="progressbar" style="width: 33%;" aria-valuenow="33" aria-valuemin="0" aria-valuemax="100"></div>
+                    </div>
+
+                    <div id="step1" class="step-content active">
+                        <div class="row ">
+                                <div class="col-lg-6 mb-3 form-group"><label for="name"><i class="fas fa-user me-1"></i> Full Name</label><input type="text" class="form-control" id="name" required></div>
+                            <div class="col-lg-6 mb-3 form-group"><label for="email"><i class="fas fa-envelope me-1"></i>Email address</label><input type="email" class="form-control" id="email" required></div>
+                            <div class="col-lg-6 mb-3 form-group"><label for="phone"><i class="fas fa-phone me-1"></i> Phone Number</label><input type="tel" class="form-control" id="phone" required></div>
+                            <div class="col-lg-6 mb-3 form-group"><label for="address"><i class="fa-solid fa-map-pin me-1"></i> Full Address</label><textarea class="form-control" id="address" rows="3" required></textarea></div>
+                        </div>
+                    </div>
+
+                    <div id="step2" class="step-content">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="form-group input-group-wrapper" onclick="document.getElementById('pickupDate').showPicker()">
+                                    <label for="pickupDate">Pickup Date</label>
+                                    <input type="date" class="form-control" id="pickupDate" required>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-group input-group-wrapper" onclick="document.getElementById('pickupTime').focus()">
+                                    <label for="pickupTime">Pickup Time</label>
+                                    <select class="form-select" id="pickupTime" required><option selected disabled value="">Choose a time...</option></select>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="service-tabs">
+                            <ul class="nav nav-tabs" id="serviceTab" role="tablist"></ul>
+                            <div class="tab-content" id="serviceTabContent" style="border: 1px solid #dee2e6; border-top: none; padding: 1.5rem; border-radius: 0 0 0.25rem 0.25rem;"></div>
+                        </div>
+                        <h4 class="mt-4 text-end">Estimated Total: ₹<span id="totalPrice">0.00</span></h4>
+                    </div>
+
+                    <div id="step3" class="step-content">
+                        <div id="summary" class="summary-card"></div>
+                        <div class="my-3 form-check"><input type="checkbox" class="form-check-input" id="terms" required><label class="form-check-label" for="terms">I accept the <a href="#">Terms & Conditions</a></label></div>
+                        <div class="d-flex "><div class="g-recaptcha" data-sitekey="YOUR_SITE_KEY"></div></div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-light" id="prevBtn" style="display: none;">Previous</button>
+                    <button type="button" class="btn btn-primary" id="nextBtn">Next <i class="bi bi-arrow-right"></i></button>
+                    <button type="button" class="btn btn-success" id="submitBtn" style="display: none;"><i class="bi bi-check-lg"></i> Confirm & Schedule</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+    document.addEventListener('DOMContentLoaded', function () {
+        const nextBtn = document.getElementById('nextBtn');
+        const prevBtn = document.getElementById('prevBtn');
+        const submitBtn = document.getElementById('submitBtn');
+        const steps = document.querySelectorAll('.step-content');
+        const progressBar = document.getElementById('progressBar');
+        const pickupTimeSelect = document.getElementById('pickupTime');
+        const serviceTab = document.getElementById('serviceTab');
+        const serviceTabContent = document.getElementById('serviceTabContent');
+        const totalPriceEl = document.getElementById('totalPrice');
+
+        let currentStep = 0;
+        let orderDetails = {};
+
+        const servicesData = {
+            "Dry Cleaning": { icon: "bi-wind", items: { "Shirt": 50, "Pant": 70 } },
+            "Ironing": { icon: "bi-thermometer-half", items: { "Shirt": 15, "Pant": 20 } },
+            "Wash + Fold": { icon: "bi-stack", items: { "Shirt": 30, "Pant": 40 } },
+            "Drying + Fold": { icon: "bi-box-seam", items: { "Shirt": 25, "Pant": 35 } },
+            "Wash + Dry + Iron": { icon: "bi-gem", items: { "Shirt": 60, "Pant": 80 } }
+        };
+
+        const formatTime = (hour) => `${hour.toString().padStart(2, '0')}:00`;
+        const formatAmPm = (hour) => `${hour > 12 ? hour - 12 : hour}:00 ${hour >= 12 ? 'PM' : 'AM'}`;
+
+        const populateTimeSlots = () => {
+            for (let hour = 8; hour < 18; hour++) {
+                const startTime = formatTime(hour);
+                const endTime = formatTime(hour + 1);
+                const displayTime = `${formatAmPm(hour)} - ${formatAmPm(hour + 1)}`;
+                const option = new Option(displayTime, `${startTime}-${endTime}`);
+                pickupTimeSelect.add(option);
+            }
+        };
+
+        const createServiceTabs = () => {
+            let isFirst = true;
+            for (const serviceName in servicesData) {
+                const serviceId = serviceName.replace(/[^a-zA-Z0-9]/g, "");
+                orderDetails[serviceName] = {};
+
+                const navItem = document.createElement('li');
+                navItem.className = 'nav-item';
+                navItem.innerHTML = `<a class="nav-link ${isFirst ? 'active' : ''}" id="tab-${serviceId}" data-bs-toggle="tab" href="#pane-${serviceId}" role="tab"><i class="bi ${servicesData[serviceName].icon}"></i> ${serviceName}</a>`;
+                serviceTab.appendChild(navItem);
+
+                const tabPane = document.createElement('div');
+                tabPane.className = `tab-pane fade ${isFirst ? 'show active' : ''}`;
+                tabPane.id = `pane-${serviceId}`;
+                
+                const items = servicesData[serviceName].items;
+                for (const itemName in items) {
+                    const itemPrice = items[itemName];
+                    orderDetails[serviceName][itemName] = 0;
+                    const itemRow = document.createElement('div');
+                    itemRow.className = 'item-row';
+                    itemRow.innerHTML = `
+                        <span>${itemName} <small class="text-muted">(₹${itemPrice.toFixed(2)})</small></span>
+                        <div class="input-group item-quantity" style="width: 130px;">
+                            <button class="btn btn-outline-secondary btn-sm" type="button" data-action="decrement">-</button>
+                            <input type="text" class="form-control form-control-sm text-center" value="0" data-service="${serviceName}" data-item="${itemName}" readonly>
+                            <button class="btn btn-outline-secondary btn-sm" type="button" data-action="increment">+</button>
+                        </div>`;
+                    tabPane.appendChild(itemRow);
+                }
+                serviceTabContent.appendChild(tabPane);
+                isFirst = false;
+            }
+        };
+
+        const updateUI = () => {
+            const progress = ((currentStep + 1) / steps.length) * 100;
+            progressBar.style.width = `${progress}%`;
+            progressBar.setAttribute('aria-valuenow', progress);
+            steps.forEach((step, index) => step.classList.toggle('active', index === currentStep));
+            prevBtn.style.display = currentStep > 0 ? 'inline-block' : 'none';
+            nextBtn.style.display = currentStep < steps.length - 1 ? 'inline-block' : 'none';
+            submitBtn.style.display = currentStep === steps.length - 1 ? 'inline-block' : 'none';
+            if (currentStep === steps.length - 1) generateSummary();
+        };
+
+        const validateStep = (stepIndex) => {
+            if (stepIndex === 0) {
+                const inputs = steps[0].querySelectorAll('input, textarea');
+                for (const input of inputs) {
+                    if (!input.value.trim()) { alert(`Please fill in the ${input.previousElementSibling.textContent} field.`); return false; }
+                }
+                if (!/^\S+@\S+\.\S+$/.test(document.getElementById('email').value)) { alert('Please enter a valid email address.'); return false; }
+            } else if (stepIndex === 1) {
+                if (!document.getElementById('pickupDate').value || !pickupTimeSelect.value) { alert('Please select a pickup date and time.'); return false; }
+                if (Object.values(orderDetails).flatMap(Object.values).reduce((sum, q) => sum + q, 0) === 0) { alert('Please select at least one item.'); return false; }
+            } else if (stepIndex === 2) {
+                if (!document.getElementById('terms').checked) { alert('You must accept the Terms & Conditions.'); return false; }
+                if (grecaptcha.getResponse().length === 0) { alert('Please complete the reCAPTCHA.'); return false; }
+            }
+            return true;
+        };
+
+        const updateTotalPrice = () => {
+            let total = 0;
+            for (const serviceName in orderDetails) {
+                for (const itemName in orderDetails[serviceName]) {
+                    total += orderDetails[serviceName][itemName] * servicesData[serviceName].items[itemName];
+                }
+            }
+            totalPriceEl.textContent = total.toFixed(2);
+        };
+
+        const generateSummary = () => {
+            const summaryDiv = document.getElementById('summary');
+            let summaryHtml = `
+                <h5><i class="bi bi-person-circle"></i> Personal Details</h5>
+                <p class="ms-4"><strong>Name:</strong> ${document.getElementById('name').value}<br>
+                <strong>Email:</strong> ${document.getElementById('email').value}<br>
+                <strong>Phone:</strong> ${document.getElementById('phone').value}<br>
+                <strong>Address:</strong> ${document.getElementById('address').value}</p>
+                <h5><i class="bi bi-calendar-check"></i> Schedule</h5>
+                <p class="ms-4"><strong>Pickup:</strong> ${document.getElementById('pickupDate').value} at ${pickupTimeSelect.options[pickupTimeSelect.selectedIndex].text}</p>
+                <h5><i class="bi bi-basket"></i> Order Details</h5>`;
+            
+            let totalCost = 0;
+            for (const serviceName in orderDetails) {
+                const items = orderDetails[serviceName];
+                const serviceTotal = Object.keys(items).reduce((sum, itemName) => sum + (items[itemName] * servicesData[serviceName].items[itemName]), 0);
+                if (serviceTotal > 0) {
+                    summaryHtml += `<div class="ms-4"><strong><i class="bi ${servicesData[serviceName].icon}"></i> ${serviceName}</strong><ul>`;
+                    for (const itemName in items) {
+                        if (items[itemName] > 0) {
+                            const price = servicesData[serviceName].items[itemName];
+                            summaryHtml += `<li>${itemName}: ${items[itemName]} x ₹${price.toFixed(2)} = ₹${(items[itemName] * price).toFixed(2)}</li>`;
+                        }
+                    }
+                    summaryHtml += `</ul></div>`;
+                    totalCost += serviceTotal;
+                }
+            }
+            summaryHtml += `<hr><h4 class="text-end">Total Estimated Cost: ₹${totalCost.toFixed(2)}</h4>`;
+            summaryDiv.innerHTML = summaryHtml;
+        };
+
+        nextBtn.addEventListener('click', () => {
+            if (validateStep(currentStep)) {
+                currentStep++;
+                updateUI();
+            }
+        });
+
+        prevBtn.addEventListener('click', () => {
+            currentStep--;
+            updateUI();
+        });
+
+        submitBtn.addEventListener('click', () => {
+            if (validateStep(currentStep)) {
+                alert('Your pickup has been scheduled successfully!');
+                bootstrap.Modal.getInstance(document.getElementById('laundryModal')).hide();
+            }
+        });
+
+        serviceTabContent.addEventListener('click', (e) => {
+            const button = e.target.closest('button[data-action]');
+            if (!button) return;
+            const input = button.parentElement.querySelector('input');
+            const { service, item } = input.dataset;
+            let quantity = parseInt(input.value, 10);
+            if (button.dataset.action === 'increment') quantity++;
+            else if (button.dataset.action === 'decrement' && quantity > 0) quantity--;
+            input.value = quantity;
+            orderDetails[service][item] = quantity;
+            updateTotalPrice();
+        });
+
+        // Initialize
+        populateTimeSlots();
+        createServiceTabs();
+        updateUI();
+    });
+    </script>
+</body>
+</html>
